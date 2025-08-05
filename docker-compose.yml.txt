@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  apache:
+    image: httpd:latest
+    container_name: meu_apache
+    ports:
+      - "8080:80"
+    volumes:
+      - ./app:/usr/local/apache2/htdocs/
+    networks:
+      - rede_apache
+
+networks:
+  rede_apache:
+    driver: bridge
+
+
