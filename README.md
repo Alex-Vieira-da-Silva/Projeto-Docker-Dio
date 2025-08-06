@@ -14,10 +14,6 @@ O projeto foi concluído com sucesso, incluindo:
 
 ---
 
-## 📂 Estrutura do Projeto
-
----
-
 ## 🚀 Funcionalidades
 
 - Servidor Apache configurado via Docker Compose
